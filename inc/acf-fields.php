@@ -377,7 +377,7 @@ function hello_child_register_acf_field_groups() {
                                 'label' => 'Subheading Color',
                                 'name' => 'subheading_color',
                                 'type' => 'color_picker',
-                                'default_value' => '#053B3F',
+                                'default_value' => '#340629',
                             ),
                             array(
                                 'key' => 'field_cta_pkg_button_text_color',
